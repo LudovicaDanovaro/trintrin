@@ -28,6 +28,9 @@ struct WearableTarget {
     8: Common.Transform calibrationWorldToMeasurementWorld;
     9: Common.Transform calibrationMeasurementToLink;
     10: Common.VectorXYZ positionScaleFactor;
+    11: bool contactActive;
+    12: double contactThreshold;
+    13: Common.VectorXYZ contactForce;
 }
 
 struct WearableTargets {
